@@ -42,7 +42,6 @@ public class LivroController {
         boolean livroEncontrado = service.deletar(id);
         if(livroEncontrado){
             return ResponseEntity.ok("Livro deletado com sucesso!");
-
         }
         return ResponseEntity.notFound().build();
 
